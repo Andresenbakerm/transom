@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Transom Translate</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07090e;
+      --surface: #10131c;
+      --border: #22283a;
+      --ink: #f4f6fc;
+      --muted: #98a1b8;
+      --accent: #97aeff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+    h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--ink); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(151, 174, 255, 0.14);
+      border: 1px solid rgba(151, 174, 255, 0.35);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="pill">100% On-Device · Zero Cloud Upload</span>
+    <h1>Privacy Policy — Transom Translate</h1>
+    <div class="meta">
+      Effective Date: January 1, 2027 &middot; Package: <code>app.transom.translate</code>
+    </div>
+
+    <h2>1. Summary: 100% On-Device Translation</h2>
+    <p>Like a transom window lets light through, <strong>Transom</strong> floats a clear on-device window over other apps so that <strong>your screen content never leaves your device</strong>.</p>
+    <ul>
+      <li><strong>Zero cloud translation APIs:</strong> OCR, language detection, and translation all run locally on your Android device.</li>
+      <li><strong>Zero accounts, ads, or analytics:</strong> No sign-in, no ad SDKs, and no third-party analytics trackers.</li>
+      <li><strong>Zero disk storage of screen text:</strong> Translations live strictly in volatile RAM and are wiped on close, manual clear, or screen lock.</li>
+    </ul>
+
+    <h2>2. AccessibilityService API Disclosure</h2>
+    <p>Transom uses the Android <code>AccessibilityService</code> API (window text retrieval and on-demand screen snapshots) strictly when you enable the service and tap <strong>Start Transom</strong> to display the floating translation window and translate visible foreign text in place without continuous screen recording.</p>
+    <ul>
+      <li>Password inputs, PIN pads, and editable text fields are skipped and redacted.</li>
+      <li>Screen text and snapshots are processed only in temporary RAM and discarded immediately.</li>
+      <li>No screen content, screenshots, or inputs are ever saved, logged externally, or sent off-device.</li>
+      <li>You can close the window or revoke Accessibility permission at any time in Android Settings.</li>
+    </ul>
+
+    <h2>3. Opt-In Live Video Captions (MediaProjection)</h2>
+    <p>Normal scrolling and reading never use MediaProjection. The optional Pro <strong>Live Video Captions</strong> mode uses <code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code> with an ongoing notification and one-tap <strong>Stop</strong> control to translate rapidly changing video subtitles (~3 fps) strictly in RAM. Password and editable fields remain redacted, zero audio is captured, and zero frames or subtitles are saved or uploaded.</p>
+
+    <h2>4. Offline Language Packs &amp; On-Device Libraries</h2>
+    <ul>
+      <li><strong>Mozilla Firefox Translations (Bergamot):</strong> User-requested offline translation packs downloaded over HTTPS from Mozilla's public CDN and verified via SHA-256. No personal or screen data is sent.</li>
+      <li><strong>PaddleOCR (PP-OCRv5):</strong> Optional on-device OCR packs downloaded only when you choose non-Latin languages.</li>
+      <li><strong>Google ML Kit (On-Device):</strong> Used locally via Google Play Services for OCR, language detection, and fallback translation packs. Your screen text, images, and translations never leave your device. Per Google's ML Kit privacy terms, Google Play Services may collect minimal anonymized device and performance diagnostic metrics to maintain Play Services modules.</li>
+    </ul>
+
+    <h2>5. In-App Purchases (Google Play Billing)</h2>
+    <p>The optional one-time <strong>Pro Lifetime Unlock</strong> is processed entirely by Google Play Billing. Transom operates no backend servers and does not collect your name, email, or payment details. Only a local unlock flag and a one-way SHA-256 hash of the purchase token are stored privately on-device so Pro works 100% offline.</p>
+
+    <h2>6. Data Sharing, Retention &amp; Contact</h2>
+    <p>Transom does not collect, sell, or share your screen text, screenshots, or personal data (aside from Google Play Billing for optional Pro purchases and Google Play Services' minimal device/performance diagnostics for on-device ML Kit modules described above). All local settings and downloaded packs are deleted if you clear app storage or uninstall the app. For privacy questions or support, contact: <a href="mailto:andresenbakerm@gmail.com" style="color: var(--accent);">andresenbakerm@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
